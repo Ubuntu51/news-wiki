@@ -1,57 +1,57 @@
 {
  "label": "Kalenderwoche 49 / 2026",
- "generated_at": "29.11.2026, 07:04 Uhr",
+ "generated_at": "29.11.2026, 18:04 Uhr",
  "model": "deepseek-v3.2",
  "predictions": [
   {
    "nr": 1,
-   "title": "Eskalation der Sicherheitslage in Osteuropa",
-   "category": "Sicherheit / Geopolitik",
+   "title": "Eskalation der handelspolitischen Spannungen zwischen USA und EU",
+   "category": "Wirtschaft / Außenpolitik",
    "horizon": "kurzfristig (bis 1 Woche)",
    "level": "hoch",
    "probability": 80,
-   "reason": "Die Einrichtung einer polnischen Flugverbotszone an der Grenze zur Ukraine und die erneute, dringliche Beitrittsforderung der Ukraine an die NATO deuten auf eine unmittelbare Verschärfung der regionalen Sicherheitslage hin.",
-   "signal": "Eine mögliche Verstärkung der militärischen Präsenz oder weitere einschränkende Maßnahmen entlang der NATO-Ostflanke sowie diplomatische Noten oder Erklärungen zu den Vorfällen wären zu beobachten."
+   "reason": "Die Vereinigten Staaten haben in der KW 48 neue Zölle gegen die EU und 13 weitere Handelspartner angekündigt. Der Wochenausblick stellt zudem fest, dass diese Maßnahme die handelspolitischen Spannungen weiter verschärfen dürfte.",
+   "signal": "In der kommenden Woche wären offizielle Stellungnahmen oder Gegenmaßnahmen der Europäischen Kommission, deutliche Reaktionen aus der deutschen Wirtschaft oder erste konkrete Umsetzungsschritte der US-Zölle zu beobachten."
   },
   {
    "nr": 2,
-   "title": "Zuspitzung der Handelskonflikte",
-   "category": "Wirtschaft",
-   "horizon": "mittelfristig (2-4 Wochen)",
+   "title": "Intensivierte innenpolitische Debatte um BSW-AfD-Kooperation",
+   "category": "Politik (Innenpolitik)",
+   "horizon": "kurzfristig (bis 1 Woche)",
    "level": "hoch",
-   "probability": 85,
-   "reason": "Die Ankündigung neuer US-Zölle gegen die EU und weitere Handelspartner markiert einen konkreten Eskalationsschritt, der wahrscheinlich zu Gegenmaßnahmen und verschärften Verhandlungen führen wird.",
-   "signal": "In der kommenden Woche wären erste offizielle Reaktionen der betroffenen Staaten, mögliche Vergeltungsankündigungen oder die Einberufung von Krisentreffen auf EU-Ebene oder bei der WTO zu erwarten."
+   "probability": 90,
+   "reason": "Die Partei Bündnis Sahra Wagenknecht (BSW) stimmte für eine punktuelle Zusammenarbeit mit der AfD. Der Wochenausblick prognostiziert, dass diese Entscheidung die innenpolitische Debatte in der kommenden Woche dominieren wird.",
+   "signal": "Dies wäre an verstärkten medialen und politischen Diskussionen, Reaktionen anderer Parteien (insbesondere der Ampelkoalition und der Union) sowie möglicherweise an ersten konkreten Projekten oder Anträgen im Bundestag oder Landesparlamenten erkennbar."
   },
   {
    "nr": 3,
-   "title": "Intensivierung der Debatte um KI-Regulierung und Cybersicherheit",
-   "category": "KI / Sicherheit",
+   "title": "Verschärfung der Sicherheitslage an der polnisch-ukrainischen Grenze",
+   "category": "Sicherheit / Außenpolitik",
    "horizon": "mittelfristig (2-4 Wochen)",
-   "level": "hoch",
-   "probability": 75,
-   "reason": "Die konkrete Warnung des BSI vor autonomen, KI-gesteuerten Cyberangriffen und die Gegenmaßnahmen von Anbietern wie Signal setzen das Thema mit neuer Dringlichkeit auf die politische Agenda.",
-   "signal": "Es ist wahrscheinlich, dass in der kommenden Woche Forderungen nach schnelleren Gesetzgebungsverfahren (z.B. EU-AI Act), Stellungnahmen von Politikern oder neuen Sicherheitsempfehlungen für Unternehmen und Behörden folgen."
+   "level": "mittel",
+   "probability": 60,
+   "reason": "Polen richtete eine Flugverbotszone an seiner Grenze zur Ukraine ein. Diese einseitige Maßnahme deutet auf erhöhte Spannungen und ein gestiegenes Sicherheitsbedürfnis hin, das sich im Kontext des andauernden Krieges und der NATO-Debatte weiter zuspitzen könnte.",
+   "signal": "Eine Entwicklung zeichnete sich ab, wenn es zu weiteren militärischen oder sicherheitspolitischen Maßnahmen Polens oder der NATO in der Region, zu diplomatischen Verstimmungen oder zu Zwischenfällen im Luftraum kommt."
   },
   {
    "nr": 4,
-   "title": "Polarisierung im deutschen Parteiensystem",
-   "category": "Politik (Innenpolitik)",
+   "title": "Fortsetzung der NATO-Debatte über ukrainischen Beitritt ohne Durchbruch",
+   "category": "Politik (Sicherheitspolitik)",
    "horizon": "mittelfristig (2-4 Wochen)",
-   "level": "mittel",
-   "probability": 65,
-   "reason": "Die Entscheidung des BSW für eine punktuelle Zusammenarbeit mit der AfD stellt eine neue und konfliktträchtige Dynamik im politischen Spektrum dar, die zu innerparteilichen Diskussionen und klärenden Positionierungen führen wird.",
-   "signal": "In der kommenden Woche könnten sich weitere Politiker des BSW oder der AfD öffentlich zu dieser Kooperationsoption äußern, und andere Parteien (SPD, Grüne, Linke, Union) werden wahrscheinlich scharfe Reaktionen und Abgrenzungen formulieren."
+   "level": "hoch",
+   "probability": 75,
+   "reason": "Der ukrainische Präsident Selenskyj warb vor der NATO erneut für einen schnellen Beitritt. Die Debatte steht im Zeichen geopolitischer Spannungen, jedoch wurde kein unmittelbarer Konsens oder Beschluss gemeldet.",
+   "signal": "In den kommenden Wochen wären weitere diplomatische Aktivitäten und Statements von NATO-Partnern, insbesondere von Schlüsselstaaten wie den USA und Deutschland, zu erwarten, jedoch keine Ankündigung eines konkreten Beitrittsverfahrens."
   },
   {
    "nr": 5,
-   "title": "Verstärkte militärische Spannungen im asiatisch-pazifischen Raum",
-   "category": "Geopolitik / Sicherheit",
-   "horizon": "kurzfristig (bis 1 Woche)",
+   "title": "Zunehmende Fokussierung auf Bedrohungen aus dem Weltraum",
+   "category": "Sicherheit",
+   "horizon": "mittelfristig (2-4 Wochen)",
    "level": "mittel",
-   "probability": 60,
-   "reason": "Die Verstärkung der chinesischen Militäraktivitäten in der Taiwanstraße kurz vor der Wahl auf Taiwan erhöht das Risiko von Zwischenfällen oder rhetorischer Eskalation.",
-   "signal": "In der kommenden Woche sind weitere Patrouillen oder Manöver in der Region, scharfe diplomatische Proteste Taiwans oder der USA sowie mögliche Wahlkampfaussagen taiwanesischer Kandidaten zu diesem Thema wahrscheinlich."
+   "probability": 65,
+   "reason": "Westliche Geheimdienste warnen vor einem möglichen russischen Satelliten mit Atomsprengkopf im Erdorbit noch in diesem Jahr. Dies passt zum beschriebenen Trend, dass sich sicherheitspolitische Bedrohungen in neue Dimensionen wie den Weltraum verlagern.",
+   "signal": "Eine konkretere Entwicklung wäre an weiteren Warnungen oder Analysen von Sicherheitsbehörden, Diskussionen in Gremien wie dem UN-Sicherheitsrat oder technischen Gegenmaßnahmen-Planungen der NATO oder einzelner Staaten abzulesen."
   }
  ]
 }
