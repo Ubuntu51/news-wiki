@@ -7,8 +7,9 @@ body_class: archive
 
 # 📅 Tageszusammenfassungen November 2026
 
-Zuletzt aktualisiert: 28.11.2026, 18:06 Uhr.
+Zuletzt aktualisiert: 29.11.2026, 07:05 Uhr.
 
+- [29.11.2026, 07:04 Uhr](2026-11-29_07-04.html)
 - [28.11.2026, 18:03 Uhr](2026-11-28_18-03.html)
 - [28.11.2026, 07:04 Uhr](2026-11-28_07-04.html)
 - [27.11.2026, 18:04 Uhr](2026-11-27_18-04.html)
