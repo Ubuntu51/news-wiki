@@ -14,13 +14,15 @@ body_class: prognose
 
 ## 📊 Prognose-Bilanz
 
-- **Trefferquote gesamt:** 18 von 58 (31 %) (aus 12 geprüften Zeiträumen)
-- ✅ eingetroffen: 13 · 🟡 teilweise: 10 · ❌ nicht eingetroffen: 35 · ⏳ offen: 4
+- **Trefferquote gesamt:** 20 von 65 (31 %) (aus 13 geprüften Zeiträumen)
+- ✅ eingetroffen: 14 · 🟡 teilweise: 12 · ❌ nicht eingetroffen: 39 · ⏳ offen: 4
 
 ## Nach Monat
 
 <div class="card-grid">
+<div class="card"><span class="tag tag-outlook">Prognose</span><a href="2026/11/ausblick.html">Zukunftsprognose November 2026 (7 Prognosen)</a></div>
 <div class="card"><span class="tag tag-outlook">Prognose</span><a href="2026/10/ausblick.html">Zukunftsprognose Oktober 2026 (7 Prognosen)</a></div>
+<div class="card"><span class="tag tag-check">Check</span><a href="2026/10/prognose-check.html">Prognose-Check November 2026 – 29 %</a></div>
 <div class="card"><span class="tag tag-outlook">Prognose</span><a href="2026/09/ausblick.html">Zukunftsprognose September 2026 (5 Prognosen)</a></div>
 <div class="card"><span class="tag tag-check">Check</span><a href="2026/09/prognose-check.html">Prognose-Check Oktober 2026 – 75 %</a></div>
 <div class="card"><span class="tag tag-outlook">Prognose</span><a href="2026/08/ausblick.html">Zukunftsprognose August 2026 (7 Prognosen)</a></div>

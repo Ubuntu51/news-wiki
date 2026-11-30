@@ -7,26 +7,26 @@ body_class: home
 
 <div class="hero">
   <h1>📰 Nachrichten-Wiki</h1>
-  <p>Automatisch erzeugt aus den Tageszusammenfassungen. Zuletzt aktualisiert: 29.11.2026, 18:07 Uhr.</p>
+  <p>Automatisch erzeugt aus den Tageszusammenfassungen. Zuletzt aktualisiert: 30.11.2026, 07:06 Uhr.</p>
 </div>
 
 <div class="stats">
-  <div class="stat"><strong>211</strong><span>Tagesausgaben</span></div>
+  <div class="stat"><strong>212</strong><span>Tagesausgaben</span></div>
   <div class="stat"><strong>15</strong><span>Wochenausgaben</span></div>
-  <div class="stat"><strong>3</strong><span>Monatsausgaben</span></div>
-  <div class="stat"><strong>14</strong><span>Prognosen</span></div>
+  <div class="stat"><strong>4</strong><span>Monatsausgaben</span></div>
+  <div class="stat"><strong>15</strong><span>Prognosen</span></div>
   <div class="stat"><strong>31 %</strong><span>Trefferquote</span></div>
 </div>
 
 <div class="card featured">
   <span class="tag">Neueste Zusammenfassung</span>
-  <a href="2026/11/2026-11-29_18-04.html">29.11.2026, 18:04 Uhr – Tageszusammenfassung</a>
+  <a href="2026/11/2026-11-30_07-04.html">30.11.2026, 07:04 Uhr – Tageszusammenfassung</a>
 </div>
 
 ## Tageszusammenfassungen
 
 <div class="card-grid">
-<div class="card"><span class="tag tag-day">Tage</span><a href="2026/11/index.html">Tageszusammenfassungen November 2026 (57)</a></div>
+<div class="card"><span class="tag tag-day">Tage</span><a href="2026/11/index.html">Tageszusammenfassungen November 2026 (58)</a></div>
 <div class="card"><span class="tag tag-day">Tage</span><a href="2026/10/index.html">Tageszusammenfassungen Oktober 2026 (61)</a></div>
 <div class="card"><span class="tag tag-day">Tage</span><a href="2026/09/index.html">Tageszusammenfassungen September 2026 (60)</a></div>
 <div class="card"><span class="tag tag-day">Tage</span><a href="2026/08/index.html">Tageszusammenfassungen August 2026 (33)</a></div>
@@ -55,6 +55,7 @@ body_class: home
 ## Monatszusammenfassungen
 
 <div class="card-grid">
+<div class="card"><span class="tag tag-month">Monat</span><a href="2026/11/monat.html">Monatszusammenfassung November 2026</a></div>
 <div class="card"><span class="tag tag-month">Monat</span><a href="2026/10/monat.html">Monatszusammenfassung Oktober 2026</a></div>
 <div class="card"><span class="tag tag-month">Monat</span><a href="2026/09/monat.html">Monatszusammenfassung September 2026</a></div>
 <div class="card"><span class="tag tag-month">Monat</span><a href="2026/08/monat.html">Monatszusammenfassung August 2026</a></div>
@@ -64,6 +65,7 @@ body_class: home
 
 <div class="card-grid">
 <div class="card"><span class="tag tag-outlook">Übersicht</span><a href="prognose.html">Alle Zukunftsprognosen</a></div>
+<div class="card"><span class="tag tag-outlook">Prognose</span><a href="2026/11/ausblick.html">Zukunftsprognose November 2026</a></div>
 <div class="card"><span class="tag tag-outlook">Prognose</span><a href="2026/10/ausblick.html">Zukunftsprognose Oktober 2026</a></div>
 <div class="card"><span class="tag tag-outlook">Prognose</span><a href="2026/09/ausblick.html">Zukunftsprognose September 2026</a></div>
 <div class="card"><span class="tag tag-outlook">Prognose</span><a href="2026/08/ausblick.html">Zukunftsprognose August 2026</a></div>

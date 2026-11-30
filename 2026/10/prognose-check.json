@@ -1,0 +1,80 @@
+{
+ "label": "November 2026",
+ "checked_at": "30.11.2026, 07:04 Uhr",
+ "model": "deepseek-v3.2",
+ "score": 2.0,
+ "counted": 7,
+ "rate": 29,
+ "items": [
+  {
+   "nr": 1,
+   "title": "Eskalation der Energiekrise und weiterer Preisanstieg",
+   "category": "Wirtschaft / Energie",
+   "horizon": "mittelfristig (2-3 Monate)",
+   "level": "hoch",
+   "probability": 80,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Monatszusammenfassung erwähnt keine Eskalation der Energiekrise oder einen weiteren Preisanstieg."
+  },
+  {
+   "nr": 2,
+   "title": "Zunahme und Ausweitung sozialer Proteste in Europa",
+   "category": "Gesellschaft / Politik",
+   "horizon": "kurzfristig (bis 1 Monat)",
+   "level": "hoch",
+   "probability": 85,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Monatszusammenfassung erwähnt keine sozialen Proteste in Europa."
+  },
+  {
+   "nr": 3,
+   "title": "Verstärkte politische Instabilität in mehreren europäischen Ländern",
+   "category": "Politik",
+   "horizon": "mittelfristig (2-3 Monate)",
+   "level": "hoch",
+   "probability": 75,
+   "status": "teilweise",
+   "evidence": "Die Zusammenfassung nennt die politische Neuausrichtung in Spanien und die geplante Zusammenarbeit zwischen BSW und AfD als innenpolitische Themen."
+  },
+  {
+   "nr": 4,
+   "title": "Weitere massive Cyberangriffe und Sicherheitsvorfälle",
+   "category": "Sicherheit / Cybersicherheit",
+   "horizon": "kurzfristig (bis 1 Monat)",
+   "level": "hoch",
+   "probability": 90,
+   "status": "eingetroffen",
+   "evidence": "Cyberangriffe waren ein Dauerbrenner und legten u.a. Personalsysteme der EU-Kommission lahm."
+  },
+  {
+   "nr": 5,
+   "title": "Intensivierung des geopolitischen Wettlaufs um Künstliche Intelligenz",
+   "category": "KI / Technologie",
+   "horizon": "mittelfristig (2-3 Monate)",
+   "level": "mittel",
+   "probability": 65,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Monatszusammenfassung enthält keine Meldungen zu KI-Produktlaunches, -Updates oder politischen Initiativen zum KI-Wettlauf."
+  },
+  {
+   "nr": 6,
+   "title": "Fortgesetzte russische Angriffe auf ukrainische Infrastruktur mit möglichen neuen Zielen",
+   "category": "Sicherheit / Geopolitik",
+   "horizon": "kurzfristig (bis 1 Monat)",
+   "level": "hoch",
+   "probability": 95,
+   "status": "teilweise",
+   "evidence": "Der Ukraine-Konflikt blieb mit Drohnenangriffen präsent, konkrete Angriffe auf neue Infrastrukturziele werden nicht genannt."
+  },
+  {
+   "nr": 7,
+   "title": "Kontroverse diplomatische Initiativen der USA unter Präsident Trump",
+   "category": "Politik / Geopolitik",
+   "horizon": "mittelfristig (2-3 Monate)",
+   "level": "mittel",
+   "probability": 60,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Monatszusammenfassung enthält keine Meldungen über kontroverse diplomatische Initiativen von US-Präsident Trump."
+  }
+ ]
+}
