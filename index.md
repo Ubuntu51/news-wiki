@@ -7,11 +7,11 @@ body_class: home
 
 <div class="hero">
   <h1>📰 Nachrichten-Wiki</h1>
-  <p>Automatisch erzeugt aus den Tageszusammenfassungen. Zuletzt aktualisiert: 03.12.2026, 18:07 Uhr.</p>
+  <p>Automatisch erzeugt aus den Tageszusammenfassungen. Zuletzt aktualisiert: 04.12.2026, 06:06 Uhr.</p>
 </div>
 
 <div class="stats">
-  <div class="stat"><strong>219</strong><span>Tagesausgaben</span></div>
+  <div class="stat"><strong>220</strong><span>Tagesausgaben</span></div>
   <div class="stat"><strong>15</strong><span>Wochenausgaben</span></div>
   <div class="stat"><strong>4</strong><span>Monatsausgaben</span></div>
   <div class="stat"><strong>15</strong><span>Prognosen</span></div>
@@ -20,13 +20,13 @@ body_class: home
 
 <div class="card featured">
   <span class="tag">Neueste Zusammenfassung</span>
-  <a href="2026/12/2026-12-03_18-05.html">03.12.2026, 18:05 Uhr – Tageszusammenfassung</a>
+  <a href="2026/12/2026-12-04_06-06.html">04.12.2026, 06:06 Uhr – Tageszusammenfassung</a>
 </div>
 
 ## Tageszusammenfassungen
 
 <div class="card-grid">
-<div class="card"><span class="tag tag-day">Tage</span><a href="2026/12/index.html">Tageszusammenfassungen Dezember 2026 (6)</a></div>
+<div class="card"><span class="tag tag-day">Tage</span><a href="2026/12/index.html">Tageszusammenfassungen Dezember 2026 (7)</a></div>
 <div class="card"><span class="tag tag-day">Tage</span><a href="2026/11/index.html">Tageszusammenfassungen November 2026 (59)</a></div>
 <div class="card"><span class="tag tag-day">Tage</span><a href="2026/10/index.html">Tageszusammenfassungen Oktober 2026 (61)</a></div>
 <div class="card"><span class="tag tag-day">Tage</span><a href="2026/09/index.html">Tageszusammenfassungen September 2026 (60)</a></div>
