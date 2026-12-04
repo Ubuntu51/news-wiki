@@ -700,6 +700,13 @@
       "size": 6434880,
       "sha256": "987463be8dd06a8a72515f641bc52210cf5be3e1e6ed6ae20c46ec540dff6b3b",
       "uploaded_at": "2026-12-03T17:07:02+00:00"
+    },
+    "2026-12-04_15-07.mp3": {
+      "key": "podcast/2026/12/2026-12-04_15-07.mp3",
+      "url": "https://pub-3e3b91913d05499984f91f9cbeed80ce.r2.dev/podcast/2026/12/2026-12-04_15-07.mp3",
+      "size": 6773952,
+      "sha256": "c9bc7b7cf5643493d1a11c23a48e6fb210640a4e72a37a341b2a6ec0d54b9a71",
+      "uploaded_at": "2026-12-04T14:15:36+00:00"
     }
   },
   "repo": "Ubuntu51/news-wiki",
