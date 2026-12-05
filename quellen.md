@@ -129,7 +129,6 @@ ohne Code zu ändern.
 |---|---|
 | NachDenkSeiten | https://www.nachdenkseiten.de/?feed=rss2 |
 | Kontext TV | https://www.kontext-tv.de/rss.xml |
-| German Foreign Policy | https://www.german-foreign-policy.com/feed.xml |
 | RT Deutsch | https://de.rt.com/rss/ |
 | Weltnetz.tv | https://weltnetz.tv/feed |
 | Free21 | https://free21.org/feed |
