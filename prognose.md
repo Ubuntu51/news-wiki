@@ -14,8 +14,8 @@ body_class: prognose
 
 ## 📊 Prognose-Bilanz
 
-- **Trefferquote gesamt:** 20 von 65 (31 %) (aus 13 geprüften Zeiträumen)
-- ✅ eingetroffen: 14 · 🟡 teilweise: 12 · ❌ nicht eingetroffen: 39 · ⏳ offen: 4
+- **Trefferquote gesamt:** 20 von 68 (29 %) (aus 14 geprüften Zeiträumen)
+- ✅ eingetroffen: 14 · 🟡 teilweise: 12 · ❌ nicht eingetroffen: 42 · ⏳ offen: 6
 
 ## Nach Monat
 
@@ -32,7 +32,9 @@ body_class: prognose
 ## Nach Woche
 
 <div class="card-grid">
+<div class="card"><span class="tag tag-week">Woche</span><a href="2026/ausblick-kw49.html">Wochenausblick KW 49 2026 (4 Prognosen)</a></div>
 <div class="card"><span class="tag tag-week">Woche</span><a href="2026/ausblick-kw48.html">Wochenausblick KW 48 2026 (5 Prognosen)</a></div>
+<div class="card"><span class="tag tag-check">Check</span><a href="2026/prognose-check-kw48.html">Prognose-Check Kalenderwoche 49 / 2026 – 0 %</a></div>
 <div class="card"><span class="tag tag-week">Woche</span><a href="2026/ausblick-kw47.html">Wochenausblick KW 47 2026 (5 Prognosen)</a></div>
 <div class="card"><span class="tag tag-check">Check</span><a href="2026/prognose-check-kw47.html">Prognose-Check Kalenderwoche 48 / 2026 – 75 %</a></div>
 <div class="card"><span class="tag tag-week">Woche</span><a href="2026/ausblick-kw46.html">Wochenausblick KW 46 2026 (5 Prognosen)</a></div>

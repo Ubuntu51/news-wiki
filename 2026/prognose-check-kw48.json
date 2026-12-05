@@ -1,0 +1,60 @@
+{
+ "label": "Kalenderwoche 49 / 2026",
+ "checked_at": "05.12.2026, 07:03 Uhr",
+ "model": "deepseek-v3.2",
+ "score": 0.0,
+ "counted": 3,
+ "rate": 0,
+ "items": [
+  {
+   "nr": 1,
+   "title": "Eskalation der handelspolitischen Spannungen zwischen USA und EU",
+   "category": "Wirtschaft / Außenpolitik",
+   "horizon": "kurzfristig (bis 1 Woche)",
+   "level": "hoch",
+   "probability": 80,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Monatszusammenfassung erwähnt keine Eskalation handelspolitischer Spannungen zwischen USA und EU, neue Zölle oder Gegenmaßnahmen."
+  },
+  {
+   "nr": 2,
+   "title": "Intensivierte innenpolitische Debatte um BSW-AfD-Kooperation",
+   "category": "Politik (Innenpolitik)",
+   "horizon": "kurzfristig (bis 1 Woche)",
+   "level": "hoch",
+   "probability": 90,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Zusammenfassung enthält keine Berichte über eine intensivierte Debatte um eine BSW-AfD-Kooperation oder entsprechende politische Reaktionen."
+  },
+  {
+   "nr": 3,
+   "title": "Verschärfung der Sicherheitslage an der polnisch-ukrainischen Grenze",
+   "category": "Sicherheit / Außenpolitik",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "mittel",
+   "probability": 60,
+   "status": "offen",
+   "evidence": "Die Zusammenfassung berichtet von einer angespannten Sicherheitslage in der Ukraine und NATO-Warnungen, erwähnt aber keine spezifische Verschärfung an der polnisch-ukrainischen Grenze oder neue Maßnahmen dort."
+  },
+  {
+   "nr": 4,
+   "title": "Fortsetzung der NATO-Debatte über ukrainischen Beitritt ohne Durchbruch",
+   "category": "Politik (Sicherheitspolitik)",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "hoch",
+   "probability": 75,
+   "status": "offen",
+   "evidence": "Die Zusammenfassung erwähnt NATO-Warnungen vor einer Konfliktausweitung, berichtet jedoch nichts über eine konkrete Fortsetzung der Debatte zum ukrainischen NATO-Beitritt oder diplomatische Aktivitäten dazu."
+  },
+  {
+   "nr": 5,
+   "title": "Zunehmende Fokussierung auf Bedrohungen aus dem Weltraum",
+   "category": "Sicherheit",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "mittel",
+   "probability": 65,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Zusammenfassung enthält keine Berichte über eine zunehmende Fokussierung auf Bedrohungen aus dem Weltraum, Warnungen vor russischen Satelliten oder entsprechende Diskussionen."
+  }
+ ]
+}
