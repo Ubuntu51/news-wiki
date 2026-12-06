@@ -6,22 +6,22 @@ title: "Wochenzusammenfassung Kalenderwoche 49 / 2026"
 
 # Wochenzusammenfassung – Kalenderwoche 49 / 2026
 
-> **Stand:** 05.12.2026, 18:03 Uhr · **Modell:** deepseek-v3.2
+> **Stand:** 06.12.2026, 07:04 Uhr · **Modell:** deepseek-v3.2
 
 # Wochenüberblick
-Die Woche stand im Zeichen einer eskalierenden Sicherheitslage durch den Krieg in der Ukraine und neue Bedrohungen im Cyberspace. Wirtschaftlich sorgten Spekulationen über eine Mega-Fusion und anhaltende Inflation für Schlagzeilen, während in mehreren europäischen Ländern politische Entscheidungen anstanden. Klimatische Warnungen und verheerende Unglücke komplettierten das Bild einer von Krisen geprägten Woche.
+Spekulationen über eine mögliche Fusion von Tesla und SpaceX sowie die angespannte Sicherheitslage durch den Krieg in der Ukraine dominierten die Berichterstattung. Wirtschaftlich bestimmten sinkende Inflationsraten, steigende Kraftstoffpreise und anhaltende Arbeitskämpfe die Woche. International sorgten Entwicklungen in Spanien, eine humanitäre Katastrophe vor Mauretanien und die Blockade der OSZE für Schlagzeilen.
 
 ## ⭐ Wichtigste Themen
-- Eine russische Drohne schlug in unmittelbarer Nähe der deutschen Botschaft in Kiew ein.
-- Die Europäische Union bewertete russische Angriffe in der Ukraine als mögliche Kriegsverbrechen.
-- Spekulationen über eine mögliche Fusion der Unternehmen Tesla und SpaceX kamen auf.
-- Die Inflationsrate in Deutschland sank im Zuge sinkender Ölpreise und des Tankrabatts auf 2,6 Prozent.
-- Die Drogeriemarktkette dm gestand einen Cyberangriff bei einem Dienstleister ein, bei dem Kundendaten abgeflossen sind.
-- Eine professionelle Spyware war mehrere Monate lang im offiziellen iOS App Store verfügbar.
-- Bei einem Bootsunglück vor der Küste Mauretaniens sind mehr als 100 Migranten ums Leben gekommen.
+- Die Huthi-Rebellen richteten ein Friedensangebot an Saudi-Arabien.
+- Die deutsche Inflationsrate sank im November auf 2,6 Prozent.
+- Bei einem Bootsunglück vor der Küste Mauretaniens kamen über 100 Migranten ums Leben.
+- Eine russische Drohne schlug direkt neben der deutschen Botschaft in Kiew ein.
+- Die Drogeriekette dm gestand ein umfangreiches Datenleck bei einem Dienstleister ein.
+- Mercedes-Benz verlängerte die Wochenarbeitszeit für Angestellte um 2,5 Stunden bei gleichem Lohn.
+- Die OSZE konnte sich nicht auf einen neuen Vorsitzenden einigen.
 
 ## Entwicklungen & Trends
-Die Sicherheitslage in der Ukraine verschärfte sich weiter, wobei der Drohneneinschlag in Kiew und die EU-Bewertung von Kriegsverbrechen die internationale Besorgnis steigerten. Parallel rückten digitale Gefahren in den Fokus, nachdem sowohl bei dm als auch im Apple App Store schwere Sicherheitsvorfälle bekannt wurden. Wirtschaftlich bewegten sich die Themen von der konjunkturellen Erholung und sinkender Inflation hin zu spekulativen Unternehmensfusionen und den konkreten Auswirkungen auslaufender Preisbremsen auf die Verbraucher.
+Die militärische Bedrohung in der Ukraine verschärfte sich durch den Drohneneinschlag in Kiew und führte zu scharfen Verurteilungen seitens der EU, die russische Angriffe auf zivile Ziele als mögliche Kriegsverbrechen bewertete. Im Wirtschaftsleben zeigten sich gegensätzliche Tendenzen: Während die Inflation in Deutschland sank, trieb das Auslaufen der Spritpreisbremse die Kraftstoffkosten in die Höhe und führte zu Warnstreiks im Handel. Die Cybersicherheit geriet durch den Fund professioneller Spyware im iOS App Store und das Datenleck bei dm wiederholt in den Fokus.
 
 ## Ausblick
-Die kommende Woche wird die politischen Weichenstellungen in Spanien und die Präsidentschaftswahl in Gambia weiter verfolgen. Die anhaltenden Warnungen vor einer Ausweitung des Ukraine-Konflikts und die Folgen der Sicherheitslücken im Cyberspace werden voraussichtlich weitere Reaktionen auf internationaler Ebene nach sich ziehen.
+Die anhaltenden Warnstreiks im Handel und die steigenden Kraftstoffpreise werden die wirtschaftliche Debatte voraussichtlich weiter prägen. Die Sicherheitslage in der Ukraine bleibt angesichts der jüngsten Eskalation und der internationalen Verurteilungen äußerst fragil.
