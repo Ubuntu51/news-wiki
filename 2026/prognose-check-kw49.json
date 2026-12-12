@@ -1,0 +1,50 @@
+{
+ "label": "Kalenderwoche 50 / 2026",
+ "checked_at": "12.12.2026, 07:11 Uhr",
+ "model": "deepseek-v3.2",
+ "score": 0.5,
+ "counted": 4,
+ "rate": 12,
+ "items": [
+  {
+   "nr": 1,
+   "title": "Eskalation der Warnstreiks im Einzelhandel",
+   "category": "Wirtschaft / Arbeitskampf",
+   "horizon": "kurzfristig (bis 1 Woche)",
+   "level": "hoch",
+   "probability": 80,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Wochenzusammenfassung berichtet nicht von Warnstreiks im Einzelhandel oder gescheiterten Verhandlungen in KW 50."
+  },
+  {
+   "nr": 2,
+   "title": "Fortgesetzter Druck auf den Bitcoin-Kurs",
+   "category": "Wirtschaft / Finanzmärkte",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "mittel",
+   "probability": 60,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Wochenzusammenfassung enthält keine Meldungen über Bitcoin, Kryptowährungen oder Finanzmarktentwicklungen."
+  },
+  {
+   "nr": 3,
+   "title": "Verstärkte diplomatische Aktivitäten zur Ukraine",
+   "category": "Politik / Internationale Sicherheit",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "hoch",
+   "probability": 75,
+   "status": "teilweise",
+   "evidence": "Es gab eine Waffenruhe und einen Gefangenenaustausch zwischen Ukraine und Russland, was eine diplomatische Annäherung darstellt, aber keine neuen internationalen Initiativen oder Gespräche Selenskyjs werden erwähnt."
+  },
+  {
+   "nr": 4,
+   "title": "Weitere Kraftstoffpreiserhöhungen in Deutschland",
+   "category": "Wirtschaft / Energie",
+   "horizon": "kurzfristig (bis 1 Woche)",
+   "level": "mittel",
+   "probability": 65,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Wochenzusammenfassung enthält keine Meldungen über Kraftstoffpreise, Tankstellen oder entsprechende politische Diskussionen."
+  }
+ ]
+}
