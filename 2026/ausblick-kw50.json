@@ -1,57 +1,47 @@
 {
  "label": "Kalenderwoche 51 / 2026",
- "generated_at": "12.12.2026, 07:11 Uhr",
+ "generated_at": "12.12.2026, 18:11 Uhr",
  "model": "deepseek-v3.2",
  "predictions": [
   {
    "nr": 1,
-   "title": "Weitere sicherheitsbehördliche Maßnahmen und politische Debatten zur AfD-Regierung",
-   "category": "Politik / Innere Sicherheit",
+   "title": "Eskalation der innenpolitischen Spannungen und Proteste",
+   "category": "Politik / Sicherheit",
    "horizon": "kurzfristig (bis 1 Woche)",
    "level": "hoch",
    "probability": 80,
-   "reason": "Die Bildung der ersten AfD-geführten Landesregierung dominierte die innenpolitische Debatte und zog sofortige Reaktionen der Sicherheitsbehörden nach sich. Der Trend der Woche zeigt eine anhaltende Debatte über politische Konsequenzen und sicherheitsbehördliche Reaktionen.",
-   "signal": "In der kommenden Woche wäre zu beobachten, ob weitere Erklärungen oder Maßnahmen von Verfassungsschutzämtern, Bundesinnenministerium oder anderen Landesregierungen folgen und die politische Debatte im Bundestag oder in Medien fortdauert."
+   "reason": "Die Wahl der ersten AfD-geführten Landesregierung in Sachsen-Anhalt löste bundesweite Demonstrationen und eine verschärfte Beobachtung durch den Verfassungsschutz aus. Dieser Trend der unmittelbaren Reaktionen wird sich fortsetzen.",
+   "signal": "Ankündigungen weiterer Großdemonstrationen, verschärfte öffentliche Stellungnahmen von Verfassungsschutzchefs oder anderen Landesregierungen sowie erste konkrete Maßnahmen der neuen Landesregierung in Magdeburg."
   },
   {
    "nr": 2,
-   "title": "Brüchigkeit der Waffenruhe in der Ukraine",
-   "category": "Außenpolitik / Sicherheit",
-   "horizon": "kurzfristig (bis 1 Woche)",
-   "level": "hoch",
-   "probability": 75,
-   "reason": "Die Waffenruhe wurde nach einer schweren militärischen Eskalation mit vielen Toten vereinbart und brachte nur eine kurze Entspannung. Der Ausblick der Woche stellt den Bestand der Waffenruhe unter hohen Beobachtungsdruck.",
-   "signal": "In Kalenderwoche 51 wäre zu beobachten, ob es erste Meldungen über Verstöße gegen die Waffenruhe gibt oder ob diplomatische Kommunikation zwischen den Konfliktparteien wieder angespannter wird."
-  },
-  {
-   "nr": 3,
-   "title": "Fortgesetzte Fokussierung auf Cybersicherheitsvorfälle",
-   "category": "Digitale Sicherheit / Wirtschaft",
+   "title": "Weitere schwere militärische Angriffe in der Ukraine",
+   "category": "Sicherheit / Internationale Politik",
    "horizon": "kurzfristig (bis 1 Woche)",
    "level": "hoch",
    "probability": 85,
-   "reason": "Die Woche war geprägt von einer kritischen Microsoft-Zero-Day-Lücke und einem spektakulären Cyberangriff auf Nestlé mit Lösegeldforderung. Cybersicherheit wird als Dauerthema beschrieben.",
-   "signal": "In der kommenden Woche wäre zu beobachten, ob weitere Unternehmen ähnliche Angriffe melden, ob es Updates zur Nestlé-Situation gibt oder ob Behörden neue Warnungen zu der Exchange-Lücke herausgeben."
+   "reason": "Die Zusammenfassung beschreibt eine weitere Eskalation des Ukraine-Krieges mit schweren Angriffen, Anschlägen und der Tötung hochrangiger Militärs. Der Trend der anhaltenden Eskalation und direkten Ankündigungen weiterer Kampfhandlungen ist eindeutig.",
+   "signal": "Meldungen über neue Raketenangriffe auf urbane Zentren oder kritische Infrastruktur, sowie über Gefechte entlang der Frontlinie mit hohen Verlustzahlen."
   },
   {
-   "nr": 4,
-   "title": "Vertiefung der Debatte um KI-Regulierung und -Nutzung",
-   "category": "Künstliche Intelligenz / Recht",
-   "horizon": "mittelfristig (2-4 Wochen)",
-   "level": "mittel",
-   "probability": 60,
-   "reason": "Die Berichterstattung zu KI verschob sich laut Wochenzusammenfassung von konkreten Vorfällen hin zu regulatorischen und ethischen Fragen, was durch die Klage der NYT gegen SpaceXSI wegen unerlaubten KI-Trainings belegt wird.",
-   "signal": "In den kommenden Wochen wäre zu beobachten, ob sich die mediale und politische Diskussion um KI-Regeln intensiviert oder ob ähnliche juristische Schritte gegen andere KI-Unternehmen angekündigt werden."
-  },
-  {
-   "nr": 5,
-   "title": "Fortschritte oder erste Konkretisierungen der Reformpartnerschaft",
-   "category": "Politik / Wirtschaft",
+   "nr": 3,
+   "title": "Zunahme kritischer Cybersicherheitsvorfälle",
+   "category": "Sicherheit / Wirtschaft",
    "horizon": "mittelfristig (2-4 Wochen)",
    "level": "mittel",
    "probability": 65,
-   "reason": "Bund, Länder und Gemeinden einigten sich nachts auf die Eckpunkte der Reformpartnerschaft. Diese Einigung nach langen Verhandlungen deutet auf einen erhöhten Handlungsdruck und mögliche nächste Schritte hin.",
-   "signal": "In den kommenden Wochen wäre zu beobachten, ob erste Arbeitsgruppen eingesetzt werden, ein Zeitplan veröffentlicht wird oder konkrete Gesetzentwürfe im Zusammenhang mit der Reformpartnerschaft angekündigt werden."
+   "reason": "In Kalenderwoche 50 zeichnete sich eine Welle kritischer Vorfälle ab, darunter eine Zero-Day-Lücke bei Microsoft Exchange und ein erfolgreicher Erpressungsangriff auf Nestlé. Dieser Trend von Schwachstellen und gezielten Angriffen auf große Unternehmen wird sich voraussichtlich fortsetzen.",
+   "signal": "Neue Warnungen von IT-Sicherheitsbehörden (wie BSI oder BKA) vor weiteren Zero-Day-Lücken oder Ransomware-Kampagnen sowie Bekanntwerden weiterer Cyberangriffe auf Konzerne oder kritische Infrastrukturen."
+  },
+  {
+   "nr": 4,
+   "title": "Politische Instabilität in weiteren EU-Mitgliedstaaten",
+   "category": "Politik / Internationale Politik",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "mittel",
+   "probability": 60,
+   "reason": "Der Rücktritt der belgischen Regierung nach gescheiterten Haushaltsverhandlungen deutet auf politische Instabilität innerhalb der EU hin. Vor dem Hintergrund innenpolitischer Spannungen in Deutschland könnte dies ein Signal für ähnliche Entwicklungen in anderen Mitgliedstaaten sein.",
+   "signal": "Meldungen über Regierungskrisen, gescheiterte Koalitionsverhandlungen oder Neuwahlankündigungen in anderen europäischen Ländern."
   }
  ]
 }

@@ -32,7 +32,7 @@ body_class: prognose
 ## Nach Woche
 
 <div class="card-grid">
-<div class="card"><span class="tag tag-week">Woche</span><a href="2026/ausblick-kw50.html">Wochenausblick KW 50 2026 (5 Prognosen)</a></div>
+<div class="card"><span class="tag tag-week">Woche</span><a href="2026/ausblick-kw50.html">Wochenausblick KW 50 2026 (4 Prognosen)</a></div>
 <div class="card"><span class="tag tag-week">Woche</span><a href="2026/ausblick-kw49.html">Wochenausblick KW 49 2026 (4 Prognosen)</a></div>
 <div class="card"><span class="tag tag-check">Check</span><a href="2026/prognose-check-kw49.html">Prognose-Check Kalenderwoche 50 / 2026 – 12 %</a></div>
 <div class="card"><span class="tag tag-week">Woche</span><a href="2026/ausblick-kw48.html">Wochenausblick KW 48 2026 (5 Prognosen)</a></div>
