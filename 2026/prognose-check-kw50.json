@@ -1,0 +1,60 @@
+{
+ "label": "Kalenderwoche 51 / 2026",
+ "checked_at": "19.12.2026, 07:04 Uhr",
+ "model": "deepseek-v3.2",
+ "score": 0.5,
+ "counted": 5,
+ "rate": 10,
+ "items": [
+  {
+   "nr": 1,
+   "title": "Weitere Großdemonstrationen gegen die AfD und für Demokratie",
+   "category": "Politik / Gesellschaft",
+   "horizon": "kurzfristig (bis 1 Woche)",
+   "level": "hoch",
+   "probability": 80,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Monatszusammenfassung erwähnt keine Demonstrationen, sondern konzentriert sich auf Regierungspläne, Kündigung von Medienverträgen und die Prüfung eines Verbotsverfahrens."
+  },
+  {
+   "nr": 2,
+   "title": "Verstärkte Aktivität und Warnungen von IT-Sicherheitsbehörden",
+   "category": "Cybersicherheit",
+   "horizon": "kurzfristig (bis 1 Woche)",
+   "level": "hoch",
+   "probability": 75,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Zusammenfassung enthält keine Berichte über IT-Sicherheitsvorfälle, Warnungen des BSI oder entsprechende Aktivitäten von Unternehmen."
+  },
+  {
+   "nr": 3,
+   "title": "Eskalation der Kriegshandlungen in der Ukraine mit weiteren zivilen Opfern",
+   "category": "Internationale Sicherheit / Krieg",
+   "horizon": "kurzfristig (bis 1 Woche)",
+   "level": "hoch",
+   "probability": 85,
+   "status": "nicht_eingetroffen",
+   "evidence": "Es werden keine neuen Kriegshandlungen oder zivilen Opfer in der Ukraine gemeldet, stattdessen wird eine russische Waffenruhe über Weihnachten erwähnt."
+  },
+  {
+   "nr": 4,
+   "title": "Vertiefte Debatte um Regulierung und ökologische Folgen von KI",
+   "category": "Künstliche Intelligenz / Regulierung",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "mittel",
+   "probability": 65,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Zusammenfassung enthält keine Berichte über eine Debatte zur KI-Regulierung oder deren ökologischen Folgen."
+  },
+  {
+   "nr": 5,
+   "title": "Erste konkrete Maßnahmen des Verfassungsschutzes gegenüber der neuen Landesregierung in Sachsen-Anhalt",
+   "category": "Politik / Innere Sicherheit",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "mittel",
+   "probability": 60,
+   "status": "teilweise",
+   "evidence": "Der Bundesrat beschloss, die Erfolgsaussichten eines Verbotsverfahrens gegen die AfD prüfen zu lassen, was eine politische, aber keine konkrete operative Maßnahme des Verfassungsschutzes ist."
+  }
+ ]
+}

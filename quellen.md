@@ -97,7 +97,6 @@ ohne Code zu ändern.
 | Quelle | Feed |
 |---|---|
 | electrive.net | https://www.electrive.net/feed/ |
-| ecomento.de | https://ecomento.de/feed/ |
 | heise Autos | https://www.heise.de/autos/rss/news.rss |
 | elektroauto-news.net | https://www.elektroauto-news.net/feed/ |
 
@@ -109,7 +108,6 @@ ohne Code zu ändern.
 | BTC-Echo | https://www.btc-echo.de/feed/ |
 | Bitcoin Blog | https://bitcoinblog.de/feed/ |
 | Kryptoszene | https://kryptoszene.de/feed/ |
-| CoinDesk (übersetzt) | https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml |
 | Cointelegraph (übersetzt) | https://cointelegraph.com/rss |
 
 ### 💻 Computer
@@ -156,7 +154,7 @@ automatisch in **GitHub Actions** (`.github/workflows/daily.yml`):
    KI-Filter, Kategorisierung), bevor die echte Pipeline startet.
 2. **`news_generator.py`** – lädt die RSS-Feeds, klassifiziert Zeitungsartikel
    nach News/Wirtschaft/Politik, filtert KI-Themen und übersetzt englische
-   Artikel (DeepL/Google abwechselnd pro Tag, mit Cache). Erzeugt `news.html`
+   Artikel (DeepL, Google als Fallback, mit Cache). Erzeugt `news.html`
    (elf Tabs) und exportiert die Artikel als `news_data.json`.
 3. **`zusammenfassung.py`** – prüft die **Medienpräsenz** jeder Schlagzeile
    über Google News (wie viele andere Medien sie melden) und gewichtet so die
@@ -176,8 +174,8 @@ automatisch in **GitHub Actions** (`.github/workflows/daily.yml`):
   die Quellen-Zähler auch in der Abendausgabe erscheinen. Nur der Canary-Lauf
   und der automatische Zweitversuch setzen `SKIP_PRESENCE`, um die Anzahl der
   Google-News-Anfragen zu begrenzen.
-- **Übersetzung:** Gerade Kalendertage nutzen DeepL, ungerade Google – so bleibt
-  das DeepL-Monatslimit erhalten. Der Cache (`translation_cache.json`) wird in
+- **Übersetzung:** Standard ist DeepL, bei Fehlern (oder ohne Key) springt
+  Google ein. Der Cache (`translation_cache.json`) wird in
   GitHub Actions zwischen den Läufen wiederverwendet. Einrichtung und Modi:
   siehe `DEEPL_EINRICHTUNG.md`.
 - **Wartung:** Der `NEWS_WIKI_TOKEN` läuft nach 90 Tagen ab. Die Pipeline erkennt
