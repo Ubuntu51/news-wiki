@@ -1,57 +1,57 @@
 {
  "label": "Kalenderwoche 53 / 2026",
- "generated_at": "26.12.2026, 07:04 Uhr",
+ "generated_at": "26.12.2026, 18:06 Uhr",
  "model": "deepseek-v3.2",
  "predictions": [
   {
    "nr": 1,
-   "title": "Eskalation der Kampfhandlungen im Ukraine-Krieg",
-   "category": "Politik / Sicherheit",
+   "title": "Instabilität der Ukraine-Waffenruhe",
+   "category": "Sicherheit",
    "horizon": "kurzfristig (bis 1 Woche)",
    "level": "hoch",
-   "probability": 90,
-   "reason": "Die Wochenzusammenfassung stellt fest, dass die zweitägige Weihnachtswaffenruhe planmäßig endete und prognostiziert für die kommende Zeit eine \"Rückkehr zu Kampfhandlungen\".",
-   "signal": "Eine Zunahme von Berichten über militärische Angriffe, Artilleriebeschuss und Gefechtsmeldungen von der Frontlinie in den kommenden Tagen."
+   "probability": 80,
+   "reason": "Die Wochenzusammenfassung stellt die \"weitgehend eingehaltene\" Waffenruhe als aktuellen Zustand dar, betont aber, dass sie \"auf ihre weitere Stabilität hin beobachtet werden\" wird. Dies deutet auf eine fragile Lage hin, in der Verstöße oder ein vollständiger Bruch jederzeit möglich sind.",
+   "signal": "Meldungen über lokale Gefechtsverstöße, offizielle Anschuldigungen einer Konfliktpartei über Nichteinhaltung oder eine formale Erklärung zum Ende der Waffenruhe wären konkrete Anzeichen."
   },
   {
    "nr": 2,
-   "title": "Verschärfte rechtliche Auseinandersetzungen um KI-Produkte in Europa",
-   "category": "KI / Regulierung",
-   "horizon": "mittelfristig (2-4 Wochen)",
-   "level": "mittel",
-   "probability": 70,
-   "reason": "Das niederländische Gerichtsurteil gegen Meta und die durchgehende Diskussion um KI-Regulierung in der Woche deuten auf einen Trend zu strengeren rechtlichen Einschränkungen hin. Dieser Trend wird laut Ausblick in die kommenden Wochen hineinwirken.",
-   "signal": "Weitere Klagen oder einstweilige Verfügungen gegen KI-Hardware (wie Brillen) oder Datennutzungspraktiken anderer Tech-Unternehmen in der EU; verschärfte öffentliche Debatte über KI-Gesetze."
-  },
-  {
-   "nr": 3,
-   "title": "Fortgesetzte Verzögerung bei EU-Entscheidungen zur Verbrenner-Regulierung",
-   "category": "Klima / Mobilität",
-   "horizon": "mittelfristig (2-4 Wochen)",
-   "level": "hoch",
-   "probability": 80,
-   "reason": "Die EU hat ihre Entscheidung über eine Änderung der CO2-Vorgaben für Neuwagen bereits auf 2027 vertagt. Der Ausblick besagt, dass diese Debatte in die kommenden Wochen hineinwirken wird, was auf anhaltende Diskussionen ohne konkrete Beschlüsse hindeutet.",
-   "signal": "Verstärkte Lobbyarbeit und öffentliche Stellungnahmen von Industrie- und Umweltverbänden; keine neuen Vorschläge der EU-Kommission für eine frühere Entscheidung."
-  },
-  {
-   "nr": 4,
-   "title": "Zuspitzung der humanitären Krise in Afghanistan",
-   "category": "Humanitäre Hilfe",
-   "horizon": "mittelfristig (2-4 Wochen)",
-   "level": "hoch",
-   "probability": 85,
-   "reason": "Die Meldung, dass hunderte Kliniken wegen gedrosselter internationaler Finanzierung vor der Schließung stehen, beschreibt eine akute und strukturelle Krise ohne kurzfristige Lösungsansätze in der Zusammenfassung.",
-   "signal": "Meldungen über tatsächliche Schließungen von Gesundheitseinrichtungen und steigende Fallzahlen behandelbarer Krankheiten; Appelle von Hilfsorganisationen nach dringender finanzieller Unterstützung."
-  },
-  {
-   "nr": 5,
-   "title": "Erhöhte Aufmerksamkeit für autonome KI in der Cybersicherheit",
-   "category": "KI / Sicherheit",
+   "title": "Eskalation der Gewalt im Jemen",
+   "category": "Sicherheit",
    "horizon": "kurzfristig (bis 1 Woche)",
    "level": "",
    "probability": null,
-   "reason": "Die Vorstellung von GPT-6.2 Cyber durch OpenAI und die parallel genannten Warnungen vor Cyberangriffen und Software-Schwachstellen schaffen ein Umfeld, in dem solche neuen Tools stark diskutiert und geprüft werden.",
-   "signal": "Fachpublikationen und Sicherheitsunternehmen werden erste Analysen und Bewertungen des neuen KI-Systems veröffentlichen; mögliche Diskussionen über ethische und Sicherheitsimplikationen autonomer Cyber-KI."
+   "reason": "Die Zusammenfassung beschreibt eine Zuspitzung der Gewalt mit einem \"schweren Angriff auf ein Lager\" und stellt fest, dass die Gewalt \"weiter eskalierte\". Dieser Trend wird voraussichtlich unvermindert anhalten.",
+   "signal": "Neue Meldungen über Luftangriffe, Bodenoffensiven oder Vergeltungsschläge der Konfliktparteien, insbesondere mit hohen Opferzahlen, wären Indikatoren."
+  },
+  {
+   "nr": 3,
+   "title": "Intensivierung der KI-Regulierungsdebatte",
+   "category": "Politik / KI",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "hoch",
+   "probability": 85,
+   "reason": "Der Ausblick der Woche nennt explizit, dass die Diskussion um eine neue US-KI-Überwachungsbehörde \"an Fahrt aufnehmen\" dürfte. Dies wird durch den generellen Trend zur Regulierung (z. B. das niederländische Gerichtsurteil gegen Meta) und die Vorstellung neuer, potenziell risikobehafteter KI-Systeme wie GPT-6.2 Cyber untermauert.",
+   "signal": "Öffentliche Stellungnahmen von Politikern, Ankündigungen von parlamentarischen Anhörungen oder die Vorlage konkreter Gesetzesentwürfe zur KI-Regulierung auf US-amerikanischer oder europäischer Ebene wären zu beobachten."
+  },
+  {
+   "nr": 4,
+   "title": "Fortschritte bei autonomen Fahrassistenzsystemen in Europa",
+   "category": "Mobilität / Technologie",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "mittel",
+   "probability": 65,
+   "reason": "Die deutsche Freigabe für Teslas System wird als Teil eines \"klaren Trends\" und eines \"Voranschreitens der praktischen Umsetzung\" gewertet. Dies könnte andere Hersteller motivieren, ähnliche Anträge in Deutschland oder anderen EU-Mitgliedstaaten zu stellen.",
+   "signal": "Ankündigungen weiterer Automobilhersteller oder Zulieferer, erweiterte Fahrassistenzfunktionen in Europa auf den Markt zu bringen oder dafür regulatorische Genehmigungen zu beantragen, wären ein klares Signal."
+  },
+  {
+   "nr": 5,
+   "title": "Verzögerungen bei strengeren EU-Klimavorgaben für Autos",
+   "category": "Klima / Wirtschaft",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "mittel",
+   "probability": 60,
+   "reason": "Die EU vertagte ihre Entscheidung über schärfere CO2-Vorgaben für Neuwagen bereits auf 2027. Diese Verzögerung schafft Raum für anhaltende Lobbyarbeit und politische Debatten, die zu weiteren Abschwächungen oder einer Aufweichung der geplanten Standards führen könnten.",
+   "signal": "Veröffentlichung von Positionspapieren der Automobilindustrie, kontroverse Äußerungen von EU-Politikern zu den Kosten der Transformation oder neue Kompromissvorschläge für die ab 2027 geltenden Regeln wären Hinweise."
   }
  ]
 }
