@@ -1,0 +1,60 @@
+{
+ "label": "Kalenderwoche 52 / 2026",
+ "checked_at": "26.12.2026, 07:04 Uhr",
+ "model": "deepseek-v3.2",
+ "score": 0.5,
+ "counted": 5,
+ "rate": 10,
+ "items": [
+  {
+   "nr": 1,
+   "title": "Fortsetzung der Debatte um ein AfD-Verbotsverfahren",
+   "category": "Politik",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "hoch",
+   "probability": 90,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Monatszusammenfassung enthält keine Erwähnung einer Debatte oder von Stellungnahmen zu einem AfD-Verbotsverfahren."
+  },
+  {
+   "nr": 2,
+   "title": "Konkrete Schritte der neuen Sachsen-Anhaltiner Landesregierung",
+   "category": "Politik",
+   "horizon": "kurzfristig (bis 1 Woche)",
+   "level": "hoch",
+   "probability": 80,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Monatszusammenfassung berichtet nicht über konkrete Schritte, Gesetzesinitiativen oder administrative Maßnahmen der neuen Landesregierung in Sachsen-Anhalt."
+  },
+  {
+   "nr": 3,
+   "title": "Internationale Reaktionen auf Russlands militärische Aufstockung",
+   "category": "Sicherheit",
+   "horizon": "kurzfristig (bis 1 Woche)",
+   "level": "mittel",
+   "probability": 60,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Monatszusammenfassung erwähnt keine internationalen Reaktionen auf Russlands militärische Aufstockung, sondern behandelt die Weihnachtswaffenruhe im Ukraine-Krieg."
+  },
+  {
+   "nr": 4,
+   "title": "Forderung nach Untersuchung zu einem möglichen Iran-Krieg",
+   "category": "Internationale Politik",
+   "horizon": "kurzfristig (bis 1 Woche)",
+   "level": "mittel",
+   "probability": 50,
+   "status": "nicht_eingetroffen",
+   "evidence": "Die Monatszusammenfassung enthält keine Informationen zu Forderungen nach einer Untersuchung zu einem möglichen Iran-Krieg oder zu entsprechenden Debatten im US-Kongress."
+  },
+  {
+   "nr": 5,
+   "title": "Fortgesetzte regulatorische Maßnahmen gegen Digitalkonzerne",
+   "category": "Wirtschaft / Technologie",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "hoch",
+   "probability": 85,
+   "status": "teilweise",
+   "evidence": "Die Monatszusammenfassung erwähnt regulatorische Entscheidungen der EU (z.B. Vertagung der CO2-Vorgaben) und ein niederländisches Gerichtsurteil gegen Meta, aber keine konkreten neuen Maßnahmen gegen Digitalkonzerne wie TikTok."
+  }
+ ]
+}
