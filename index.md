@@ -7,7 +7,7 @@ body_class: home
 
 <div class="hero">
   <h1>📰 Nachrichten-Wiki</h1>
-  <p>Automatisch erzeugt aus den Tageszusammenfassungen. Zuletzt aktualisiert: 26.12.2026, 18:10 Uhr.</p>
+  <p>Automatisch erzeugt aus den Tageszusammenfassungen. Zuletzt aktualisiert: 26.12.2026, 19:51 Uhr.</p>
 </div>
 
 <div class="stats">
@@ -20,7 +20,7 @@ body_class: home
 
 <div class="card featured">
   <span class="tag">Neueste Zusammenfassung</span>
-  <a href="2026/12/2026-12-26_18-06.html">26.12.2026, 18:06 Uhr – Tageszusammenfassung</a>
+  <a href="2026/12/2026-12-26_19-45.html">26.12.2026, 19:45 Uhr – Tageszusammenfassung</a>
 </div>
 
 ## Tageszusammenfassungen

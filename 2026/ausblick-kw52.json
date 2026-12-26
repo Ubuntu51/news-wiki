@@ -1,57 +1,57 @@
 {
  "label": "Kalenderwoche 53 / 2026",
- "generated_at": "26.12.2026, 18:06 Uhr",
+ "generated_at": "26.12.2026, 19:45 Uhr",
  "model": "deepseek-v3.2",
  "predictions": [
   {
    "nr": 1,
-   "title": "Instabilität der Ukraine-Waffenruhe",
-   "category": "Sicherheit",
+   "title": "Fortgesetzte Instabilität im Ukraine-Konflikt",
+   "category": "Politik / Sicherheit",
    "horizon": "kurzfristig (bis 1 Woche)",
    "level": "hoch",
    "probability": 80,
-   "reason": "Die Wochenzusammenfassung stellt die \"weitgehend eingehaltene\" Waffenruhe als aktuellen Zustand dar, betont aber, dass sie \"auf ihre weitere Stabilität hin beobachtet werden\" wird. Dies deutet auf eine fragile Lage hin, in der Verstöße oder ein vollständiger Bruch jederzeit möglich sind.",
-   "signal": "Meldungen über lokale Gefechtsverstöße, offizielle Anschuldigungen einer Konfliktpartei über Nichteinhaltung oder eine formale Erklärung zum Ende der Waffenruhe wären konkrete Anzeichen."
+   "reason": "Die Wochenzusammenfassung beschreibt die kurzlebige Waffenruhe zwischen Ukraine und Russland, die nach ihrem Ende durch schwere Angriffe abgelöst wurde. Dieser Trend deutet auf eine weiterhin instabile und von Kampfhandlungen geprägte Lage hin.",
+   "signal": "In der kommenden Woche wäre zu beobachten, ob über offizielle Kanäle oder Nachrichtenagenturen erneute Kampfhandlungen, Luftangriffe oder Artilleriebeschuss gemeldet werden."
   },
   {
    "nr": 2,
-   "title": "Eskalation der Gewalt im Jemen",
-   "category": "Sicherheit",
-   "horizon": "kurzfristig (bis 1 Woche)",
-   "level": "",
-   "probability": null,
-   "reason": "Die Zusammenfassung beschreibt eine Zuspitzung der Gewalt mit einem \"schweren Angriff auf ein Lager\" und stellt fest, dass die Gewalt \"weiter eskalierte\". Dieser Trend wird voraussichtlich unvermindert anhalten.",
-   "signal": "Neue Meldungen über Luftangriffe, Bodenoffensiven oder Vergeltungsschläge der Konfliktparteien, insbesondere mit hohen Opferzahlen, wären Indikatoren."
-  },
-  {
-   "nr": 3,
-   "title": "Intensivierung der KI-Regulierungsdebatte",
-   "category": "Politik / KI",
-   "horizon": "mittelfristig (2-4 Wochen)",
-   "level": "hoch",
-   "probability": 85,
-   "reason": "Der Ausblick der Woche nennt explizit, dass die Diskussion um eine neue US-KI-Überwachungsbehörde \"an Fahrt aufnehmen\" dürfte. Dies wird durch den generellen Trend zur Regulierung (z. B. das niederländische Gerichtsurteil gegen Meta) und die Vorstellung neuer, potenziell risikobehafteter KI-Systeme wie GPT-6.2 Cyber untermauert.",
-   "signal": "Öffentliche Stellungnahmen von Politikern, Ankündigungen von parlamentarischen Anhörungen oder die Vorlage konkreter Gesetzesentwürfe zur KI-Regulierung auf US-amerikanischer oder europäischer Ebene wären zu beobachten."
-  },
-  {
-   "nr": 4,
-   "title": "Fortschritte bei autonomen Fahrassistenzsystemen in Europa",
-   "category": "Mobilität / Technologie",
-   "horizon": "mittelfristig (2-4 Wochen)",
-   "level": "mittel",
-   "probability": 65,
-   "reason": "Die deutsche Freigabe für Teslas System wird als Teil eines \"klaren Trends\" und eines \"Voranschreitens der praktischen Umsetzung\" gewertet. Dies könnte andere Hersteller motivieren, ähnliche Anträge in Deutschland oder anderen EU-Mitgliedstaaten zu stellen.",
-   "signal": "Ankündigungen weiterer Automobilhersteller oder Zulieferer, erweiterte Fahrassistenzfunktionen in Europa auf den Markt zu bringen oder dafür regulatorische Genehmigungen zu beantragen, wären ein klares Signal."
-  },
-  {
-   "nr": 5,
-   "title": "Verzögerungen bei strengeren EU-Klimavorgaben für Autos",
-   "category": "Klima / Wirtschaft",
+   "title": "Zunahme regulatorischer Maßnahmen gegen KI-Datenerfassung in Europa",
+   "category": "KI / Regulierung",
    "horizon": "mittelfristig (2-4 Wochen)",
    "level": "mittel",
    "probability": 60,
-   "reason": "Die EU vertagte ihre Entscheidung über schärfere CO2-Vorgaben für Neuwagen bereits auf 2027. Diese Verzögerung schafft Raum für anhaltende Lobbyarbeit und politische Debatten, die zu weiteren Abschwächungen oder einer Aufweichung der geplanten Standards führen könnten.",
-   "signal": "Veröffentlichung von Positionspapieren der Automobilindustrie, kontroverse Äußerungen von EU-Politikern zu den Kosten der Transformation oder neue Kompromissvorschläge für die ab 2027 geltenden Regeln wären Hinweise."
+   "reason": "Das niederländische Gerichtsurteil gegen Meta (Verbot des Verkaufs von KI-Brillen und der Nutzung von Aufnahmen für KI-Training) zeigt einen klaren regulatorischen Trend in Europa. Die Woche war zudem von einer intensivierten Diskussion um KI-Regulierung geprägt.",
+   "signal": "In der kommenden Woche könnte sich dies durch weitere kritische Stellungnahmen von Datenschutzbehörden, neuen Klagen gegen Tech-Unternehmen oder Ankündigungen zu verschärften EU-Regeln zur KI-Entwicklung zeigen."
+  },
+  {
+   "nr": 3,
+   "title": "Verstärkte Fokussierung auf Cybersicherheit im Finanzsektor",
+   "category": "Wirtschaft / Sicherheit",
+   "horizon": "kurzfristig (bis 1 Woche)",
+   "level": "hoch",
+   "probability": 75,
+   "reason": "Die Europäische Zentralbank hat konkret vor einer Verdoppelung von Cyberangriffen auf Banken gewarnt und zu einem Bargeldvorrat geraten. Diese deutliche Warnung wird wahrscheinlich unmittelbare Reaktionen auslösen.",
+   "signal": "Es wäre zu erwarten, dass nationale Bankenaufsichten oder große Finanzinstitute in der kommenden Woche verstärkte Sicherheitsmaßnahmen kommunizieren, Warnungen an Kunden aussprechen oder Tests ihrer Systeme ankündigen."
+  },
+  {
+   "nr": 4,
+   "title": "Fortschritte bei konkreten Wiederaufbauinitiativen für Gaza",
+   "category": "Politik / Internationale Beziehungen",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "mittel",
+   "probability": 55,
+   "reason": "Die Vereinigten Arabischen Emirate starteten ein erstes Pilotprojekt für den Wiederaufbau des Gazastreifens. Dieser konkrete Schritt könnte weitere, ähnliche Initiativen oder die Ausweitung des Projekts nach sich ziehen.",
+   "signal": "In der kommenden Woche könnten sich weitere Details zum Pilotprojekt finden, wie die Zusage weiterer Partner, die Benennung konkreter Bauvorhaben oder die Reaktion internationaler Organisationen darauf."
+  },
+  {
+   "nr": 5,
+   "title": "Verzögerungen und Diskussionen um europäische Verkehrswende",
+   "category": "Mobilität / Klima",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "hoch",
+   "probability": 70,
+   "reason": "Die EU vertagte ihre Entscheidung über eine Änderung der CO2-Vorgaben für Neuwagen auf 2027, während sie gleichzeitig fortschrittliche Fahrassistenzsysteme (wie von Tesla) zuließ. Dies deutet auf einen zögerlichen, aber technologieoffenen Kurs hin, der weiterhin kontrovers diskutiert werden wird.",
+   "signal": "In der kommenden Woche könnten Reaktionen von Automobilverbänden, Umweltorganisationen oder EU-Parlamentariern auf die Vertagung sowie Debatten über den richtigen Weg der Verkehrswende in den Medien auftauchen."
   }
  ]
 }
