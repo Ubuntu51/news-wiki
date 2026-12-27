@@ -1,57 +1,57 @@
 {
  "label": "Kalenderwoche 53 / 2026",
- "generated_at": "27.12.2026, 07:04 Uhr",
+ "generated_at": "27.12.2026, 18:09 Uhr",
  "model": "deepseek-v3.2",
  "predictions": [
   {
    "nr": 1,
-   "title": "Eskalation der Kampfhandlungen in der Ukraine",
+   "title": "Eskalation der militärischen Spannungen im Nahen Osten",
    "category": "Sicherheit",
    "horizon": "kurzfristig (bis 1 Woche)",
    "level": "hoch",
    "probability": 80,
-   "reason": "Die begrenzte Waffenruhe wurde nach ihrem Ende sofort durch schwere Angriffe gebrochen. Diese Entwicklung deutet darauf hin, dass keine nachhaltige Entspannung eingetreten ist und die Konfliktparteien zu einer Rückkehr zu intensiveren Kampfhandlungen bereit sind.",
-   "signal": "Eine Zunahme von Meldungen über schwere Artillerie- oder Raketenangriffe, Luftangriffe oder Bodenoffensiven in der Ukraine in der kommenden Woche."
+   "reason": "Die Zusammenfassung beschreibt eine Intensivierung der Konflikte mit israelischen Luftangriffen im Libanon und weiteren Angriffen im Jemen und Irak. Der Ausblick deutet auf eine Fortsetzung der militärischen Konfrontationen hin.",
+   "signal": "In Kalenderwoche 53 wären weitere Meldungen über Luftangriffe oder Bodenoperationen in der Region, insbesondere zwischen Israel und Hisbollah im Libanon oder zu Angriffen auf Schifffahrt im Roten Meer, ein Indiz."
   },
   {
    "nr": 2,
-   "title": "Fortgesetzte internationale Debatten zur KI-Regulierung",
-   "category": "KI / Politik",
-   "horizon": "mittelfristig (2-4 Wochen)",
+   "title": "Bruch der brüchigen Waffenruhe in der Ukraine",
+   "category": "Sicherheit",
+   "horizon": "kurzfristig (bis 1 Woche)",
    "level": "hoch",
-   "probability": 90,
-   "reason": "Die Vorstellung von GPT-6.2 Cyber (Sicherheits-KI) und das Gerichtsurteil gegen Meta in den Niederlanden zeigen, dass die Themen KI-Einsatz, Datenschutz und Regulierung weiterhin ganz oben auf der Agenda stehen. Diese Debatten werden über die Feiertage hinausreichen.",
-   "signal": "Erste öffentliche Stellungnahmen von Politikern, Regulierungsbehörden oder Industrievertretern nach der Weihnachtspause zu den jüngsten KI-Entwicklungen und dem Meta-Urteil."
+   "probability": 75,
+   "reason": "Die Waffenruhe wurde bereits nach ihrem Ende durch neue schwere Angriffe abgelöst und als \"kurzlebig\" und \"brüchig\" beschrieben. Der Ausblick prognostiziert wiederaufgeflammte Kämpfe.",
+   "signal": "Eine offizielle Erklärung zum Ende des Waffenstillstands oder Berichte über verstärkte Artilleriegefechte, Drohnenangriffe oder Bodenoffensiven an der Frontlinie würden dies bestätigen."
   },
   {
    "nr": 3,
-   "title": "Erhöhte Wachsamkeit und Vorbereitungen im Finanzsektor gegen Cyberangriffe",
-   "category": "Wirtschaft / Sicherheit",
+   "title": "Verstärkte regulatorische Prüfung von KI-Anwendungen in der EU",
+   "category": "KI / Politik",
    "horizon": "mittelfristig (2-4 Wochen)",
    "level": "mittel",
    "probability": 60,
-   "reason": "Die explizite Warnung der Europäischen Zentralbank vor einer Verdopplung von Cyberangriffen auf Banken und die Empfehlung zum Bargeldvorrat ist ein deutliches Alarmsignal, das zu konkreten Maßnahmen führen wird.",
-   "signal": "Meldungen über verstärkte IT-Sicherheitsmaßnahmen bei Banken, neue Richtlinien von Aufsichtsbehörden oder öffentliche Kampagnen zur Sensibilisierung der Kunden für Cyberrisiken."
+   "reason": "Die intensive Debatte über KI-Regulierung wird laut Ausblick nach der Festtagspause an Dynamik gewinnen. Das niederländische Gerichtsurteil gegen Meta zeigt zudem regulatorischen Handlungsdruck im EU-Raum auf.",
+   "signal": "Erste Ankündigungen von EU-Gremien oder nationalen Aufsichtsbehörden zu geplanten Gesprächen, Stellungnahmen oder Untersuchungen zu KI-Systemen wie dem neu vorgestellten GPT-6.2 Cyber wären ein Signal."
   },
   {
    "nr": 4,
-   "title": "Praktische Fortschritte beim Pilotprojekt für den Gazastreifen",
-   "category": "Politik / Internationale Zusammenarbeit",
-   "horizon": "mittelfristig (2-4 Wochen)",
-   "level": "mittel",
-   "probability": 50,
-   "reason": "Der Start des ersten Pilotprojekts für den Wiederaufbau durch die Vereinigten Arabischen Emirate markiert einen konkreten, wenn auch kleinen Schritt. In den kommenden Wochen werden wahrscheinlich erste operative Details, Partner oder Teilprojekte bekannt gegeben.",
-   "signal": "Konkrete Berichte über den Beginn von Bauarbeiten, die Einbindung weiterer internationaler Partner oder die Veröffentlichung von Zeitplänen für das Pilotprojekt."
+   "title": "Fortdauernde Cyberangriffe und Datenskandale",
+   "category": "Sicherheit / Wirtschaft",
+   "horizon": "kurzfristig (bis 1 Woche)",
+   "level": "hoch",
+   "probability": 85,
+   "reason": "Cyberangriffe werden als \"durchgängige Bedrohung\" beschrieben, konkretisiert durch den globalen Datenskandal bei Yotpo. Dieser Trend wird als anhaltend dargestellt.",
+   "signal": "Neue Meldungen über Sicherheitsvorfälle bei weiteren Unternehmen oder kritischen Infrastrukturen, insbesondere mit Bezug zu geleakten Kundendaten, würden den Trend fortsetzen."
   },
   {
    "nr": 5,
-   "title": "Vertiefung der Diskussion um autonomes Fahren in Deutschland",
-   "category": "Mobilität / Technologie",
+   "title": "Verzögerungen bei umweltpolitischen EU-Entscheidungen",
+   "category": "Klima / Politik",
    "horizon": "mittelfristig (2-4 Wochen)",
-   "level": "hoch",
-   "probability": 75,
-   "reason": "Die Freigabe von Teslas „TAD“-System in Deutschland ist ein wegweisender regulatorischer Schritt, der die Diskussion über Nutzen, Sicherheit und Regeln für erweiterte Fahrassistenzsysteme neu entfachen wird.",
-   "signal": "Erste Erfahrungsberichte oder Tests von „TAD“ in deutschen Medien, Stellungnahmen von Verkehrssicherheitsorganisationen oder Diskussionen über notwendige Anpassungen der Straßenverkehrsordnung."
+   "level": "mittel",
+   "probability": 55,
+   "reason": "Die EU vertagte ihre Entscheidung zu CO2-Vorgaben für Neuwagen bereits auf 2027. Dies könnte ein Indikator für einen breiteren Trend politischer Verzögerungen bei umstrittenen Umweltregulierungen sein.",
+   "signal": "Wenn in KW53 weitere Berichte über Diskussionen oder Vertagungen ähnlicher umweltpolitischer Vorhaben auf EU-Ebene (z.B. im Energiesektor) auftauchen, würde sich dieser Trend verfestigen."
   }
  ]
 }
