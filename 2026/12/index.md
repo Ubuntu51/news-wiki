@@ -7,8 +7,9 @@ body_class: archive
 
 # 📅 Tageszusammenfassungen Dezember 2026
 
-Zuletzt aktualisiert: 28.12.2026, 18:07 Uhr.
+Zuletzt aktualisiert: 29.12.2026, 07:07 Uhr.
 
+- [29.12.2026, 07:07 Uhr](2026-12-29_07-07.html)
 - [28.12.2026, 18:05 Uhr](2026-12-28_18-05.html)
 - [28.12.2026, 07:04 Uhr](2026-12-28_07-04.html)
 - [27.12.2026, 18:09 Uhr](2026-12-27_18-09.html)
