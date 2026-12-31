@@ -20,7 +20,7 @@ body_class: prognose
 ## Nach Monat
 
 <div class="card-grid">
-<div class="card"><span class="tag tag-outlook">Prognose</span><a href="2026/12/ausblick.html">Zukunftsprognose Dezember 2026 (7 Prognosen)</a></div>
+<div class="card"><span class="tag tag-outlook">Prognose</span><a href="2026/12/ausblick.html">Zukunftsprognose Dezember 2026 (6 Prognosen)</a></div>
 <div class="card"><span class="tag tag-outlook">Prognose</span><a href="2026/11/ausblick.html">Zukunftsprognose November 2026 (7 Prognosen)</a></div>
 <div class="card"><span class="tag tag-check">Check</span><a href="2026/11/prognose-check.html">Prognose-Check Dezember 2026 – 92 %</a></div>
 <div class="card"><span class="tag tag-outlook">Prognose</span><a href="2026/10/ausblick.html">Zukunftsprognose Oktober 2026 (7 Prognosen)</a></div>
