@@ -1,0 +1,80 @@
+{
+ "label": "Dezember 2026",
+ "checked_at": "31.12.2026, 07:04 Uhr",
+ "model": "deepseek-v3.2",
+ "score": 5.5,
+ "counted": 6,
+ "rate": 92,
+ "items": [
+  {
+   "nr": 1,
+   "title": "Verschärfte Sicherheitsmaßnahmen in der EU",
+   "category": "Sicherheit",
+   "horizon": "kurzfristig (bis 1 Monat)",
+   "level": "hoch",
+   "probability": 80,
+   "status": "teilweise",
+   "evidence": "Die Zusammenfassung berichtet von einer Häufung von Meldungen über kritische Cybersicherheitslücken, Datenlecks und staatliche Cyberangriffe, nennt aber keine konkreten neuen Sicherheitsmaßnahmen der EU."
+  },
+  {
+   "nr": 2,
+   "title": "Erhöhte Volatilität und regulatorischer Druck auf Kryptomärkte",
+   "category": "Wirtschaft",
+   "horizon": "mittelfristig (2-3 Monate)",
+   "level": "mittel",
+   "probability": 60,
+   "status": "eingetroffen",
+   "evidence": "Die Zusammenfassung stellt fest, dass die Diskussion um KI-Regulierung die Kurse von Kryptowährungen wie Bitcoin beeinflusste, was auf anhaltende Volatilität hindeutet."
+  },
+  {
+   "nr": 3,
+   "title": "Verzögerungen oder Blockaden bei weiteren EU-Hilfspaketen für die Ukraine",
+   "category": "Politik",
+   "horizon": "mittelfristig (2-3 Monate)",
+   "level": "mittel",
+   "probability": 65,
+   "status": "offen",
+   "evidence": "Die Zusammenfassung erwähnt keine Verzögerungen oder Blockaden bei EU-Hilfspaketen für die Ukraine; der Fokus liegt auf der Kriegsentwicklung und einer Waffenruhe."
+  },
+  {
+   "nr": 4,
+   "title": "Nationale Alleingänge und reduzierte Ambitionen in der Klimapolitik",
+   "category": "Klima",
+   "horizon": "mittelfristig (2-3 Monate)",
+   "level": "hoch",
+   "probability": 75,
+   "status": "eingetroffen",
+   "evidence": "Das Europäische Parlament stimmte für eine Abkehr vom geplanten Verbrenner-Aus ab 2035 und lockerte damit die europäischen Klimaschutzvorgaben."
+  },
+  {
+   "nr": 5,
+   "title": "Intensivierte Debatte über KI-Regulierung und Sicherheitsstandards",
+   "category": "KI",
+   "horizon": "kurzfristig (bis 1 Monat)",
+   "level": "hoch",
+   "probability": 80,
+   "status": "eingetroffen",
+   "evidence": "Die Diskussion um Regulierung, Ressourcenverbrauch und Fortschritte bei Künstlicher Intelligenz wird als bestimmendes Thema für den gesamten Monat genannt."
+  },
+  {
+   "nr": 6,
+   "title": "Polarisierung und Neuformation im deutschen Parteienspektrum",
+   "category": "Politik",
+   "horizon": "mittelfristig (2-3 Monate)",
+   "level": "mittel",
+   "probability": 60,
+   "status": "eingetroffen",
+   "evidence": "Die Wahl eines AfD-Politikers zum Ministerpräsidenten in Sachsen-Anhalt löste eine bundesweite Debatte und Massenproteste aus, was eine Neuformation im Parteienspektrum zeigt."
+  },
+  {
+   "nr": 7,
+   "title": "Geopolitische Verhärtung im Ukraine-Konflikt",
+   "category": "Politik/Sicherheit",
+   "horizon": "mittelfristig (2-3 Monate)",
+   "level": "hoch",
+   "probability": 85,
+   "status": "eingetroffen",
+   "evidence": "Der Krieg eskalierte weiter, eine russische Drohne schlug nahe der deutschen Botschaft in Kiew ein, und die Waffenruhe war nur kurzlebig."
+  }
+ ]
+}
