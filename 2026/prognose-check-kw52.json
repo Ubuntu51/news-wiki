@@ -1,0 +1,60 @@
+{
+ "label": "Kalenderwoche 53 / 2026",
+ "checked_at": "02.01.2027, 07:04 Uhr",
+ "model": "deepseek-v3.2",
+ "score": 0.0,
+ "counted": 0,
+ "rate": null,
+ "items": [
+  {
+   "nr": 1,
+   "title": "Eskalation der militärischen Spannungen im Nahen Osten",
+   "category": "Sicherheit",
+   "horizon": "kurzfristig (bis 1 Woche)",
+   "level": "hoch",
+   "probability": 80,
+   "status": "offen",
+   "evidence": ""
+  },
+  {
+   "nr": 2,
+   "title": "Bruch der brüchigen Waffenruhe in der Ukraine",
+   "category": "Sicherheit",
+   "horizon": "kurzfristig (bis 1 Woche)",
+   "level": "hoch",
+   "probability": 75,
+   "status": "offen",
+   "evidence": ""
+  },
+  {
+   "nr": 3,
+   "title": "Verstärkte regulatorische Prüfung von KI-Anwendungen in der EU",
+   "category": "KI / Politik",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "mittel",
+   "probability": 60,
+   "status": "offen",
+   "evidence": ""
+  },
+  {
+   "nr": 4,
+   "title": "Fortdauernde Cyberangriffe und Datenskandale",
+   "category": "Sicherheit / Wirtschaft",
+   "horizon": "kurzfristig (bis 1 Woche)",
+   "level": "hoch",
+   "probability": 85,
+   "status": "offen",
+   "evidence": ""
+  },
+  {
+   "nr": 5,
+   "title": "Verzögerungen bei umweltpolitischen EU-Entscheidungen",
+   "category": "Klima / Politik",
+   "horizon": "mittelfristig (2-4 Wochen)",
+   "level": "mittel",
+   "probability": 55,
+   "status": "offen",
+   "evidence": ""
+  }
+ ]
+}

@@ -7,27 +7,27 @@ body_class: home
 
 <div class="hero">
   <h1>📰 Nachrichten-Wiki</h1>
-  <p>Automatisch erzeugt aus den Tageszusammenfassungen. Zuletzt aktualisiert: 01.01.2027, 18:06 Uhr.</p>
+  <p>Automatisch erzeugt aus den Tageszusammenfassungen. Zuletzt aktualisiert: 02.01.2027, 07:05 Uhr.</p>
 </div>
 
 <div class="stats">
-  <div class="stat"><strong>277</strong><span>Tagesausgaben</span></div>
-  <div class="stat"><strong>19</strong><span>Wochenausgaben</span></div>
+  <div class="stat"><strong>278</strong><span>Tagesausgaben</span></div>
+  <div class="stat"><strong>20</strong><span>Wochenausgaben</span></div>
   <div class="stat"><strong>5</strong><span>Monatsausgaben</span></div>
   <div class="stat"><strong>1</strong><span>Jahresausgaben</span></div>
-  <div class="stat"><strong>20</strong><span>Prognosen</span></div>
+  <div class="stat"><strong>21</strong><span>Prognosen</span></div>
   <div class="stat"><strong>31 %</strong><span>Trefferquote</span></div>
 </div>
 
 <div class="card featured">
   <span class="tag">Neueste Zusammenfassung</span>
-  <a href="2027/01/2027-01-01_18-04.html">01.01.2027, 18:04 Uhr – Tageszusammenfassung</a>
+  <a href="2027/01/2027-01-02_07-04.html">02.01.2027, 07:04 Uhr – Tageszusammenfassung</a>
 </div>
 
 ## Tageszusammenfassungen
 
 <div class="card-grid">
-<div class="card"><span class="tag tag-day">Tage</span><a href="2027/01/index.html">Tageszusammenfassungen Januar 2027 (2)</a></div>
+<div class="card"><span class="tag tag-day">Tage</span><a href="2027/01/index.html">Tageszusammenfassungen Januar 2027 (3)</a></div>
 <div class="card"><span class="tag tag-day">Tage</span><a href="2026/12/index.html">Tageszusammenfassungen Dezember 2026 (62)</a></div>
 <div class="card"><span class="tag tag-day">Tage</span><a href="2026/11/index.html">Tageszusammenfassungen November 2026 (59)</a></div>
 <div class="card"><span class="tag tag-day">Tage</span><a href="2026/10/index.html">Tageszusammenfassungen Oktober 2026 (61)</a></div>
@@ -38,6 +38,7 @@ body_class: home
 ## Wochenzusammenfassungen
 
 <div class="card-grid">
+<div class="card"><span class="tag tag-week">Woche</span><a href="2026/woche-53.html">Kalenderwoche 53 2026</a></div>
 <div class="card"><span class="tag tag-week">Woche</span><a href="2026/woche-52.html">Kalenderwoche 52 2026</a></div>
 <div class="card"><span class="tag tag-week">Woche</span><a href="2026/woche-51.html">Kalenderwoche 51 2026</a></div>
 <div class="card"><span class="tag tag-week">Woche</span><a href="2026/woche-50.html">Kalenderwoche 50 2026</a></div>
@@ -78,6 +79,7 @@ body_class: home
 <div class="card"><span class="tag tag-outlook">Prognose</span><a href="2026/10/ausblick.html">Zukunftsprognose Oktober 2026</a></div>
 <div class="card"><span class="tag tag-outlook">Prognose</span><a href="2026/09/ausblick.html">Zukunftsprognose September 2026</a></div>
 <div class="card"><span class="tag tag-outlook">Prognose</span><a href="2026/08/ausblick.html">Zukunftsprognose August 2026</a></div>
+<div class="card"><span class="tag tag-week">Woche</span><a href="2026/ausblick-kw53.html">Wochenausblick KW 53 2026</a></div>
 <div class="card"><span class="tag tag-week">Woche</span><a href="2026/ausblick-kw52.html">Wochenausblick KW 52 2026</a></div>
 <div class="card"><span class="tag tag-week">Woche</span><a href="2026/ausblick-kw51.html">Wochenausblick KW 51 2026</a></div>
 <div class="card"><span class="tag tag-week">Woche</span><a href="2026/ausblick-kw50.html">Wochenausblick KW 50 2026</a></div>
